@@ -118,7 +118,7 @@ export default function ParallaxCanvas({
       const scrollFraction = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
       const newFrameIndex = Math.min(
         sequence.frameCount - 1,
-        Math.floor(scrollFraction * sequence.frameCount * 2) // Adjust multiplier for scroll speed
+        Math.floor(scrollFraction * sequence.frameCount * 1.5) // Adjust multiplier for scroll speed
       );
 
       if (newFrameIndex !== frameIndexRef.current) {

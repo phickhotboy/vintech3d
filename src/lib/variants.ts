@@ -18,7 +18,7 @@ export const variants: ProductVariant[] = [
     accentColor: "hsl(0, 0%, 100%)",
     imageSequence: {
       baseUrl: "https://gganyhfscnqnzfunjxmh.supabase.co/storage/v1/object/public/Headphone/ezgif-frame-",
-      frameCount: 240,
+      frameCount: 200,
       fileType: "jpg",
     },
   },
@@ -29,7 +29,7 @@ export const variants: ProductVariant[] = [
     accentColor: "hsl(0, 0%, 85%)",
     imageSequence: {
       baseUrl: "https://gganyhfscnqnzfunjxmh.supabase.co/storage/v1/object/public/VT%20Flow/ezgif-frame-",
-      frameCount: 240,
+      frameCount: 200,
       fileType: "jpg",
     },
   },
@@ -40,7 +40,7 @@ export const variants: ProductVariant[] = [
     accentColor: "hsl(220, 40%, 70%)",
      imageSequence: {
       baseUrl: "https://gganyhfscnqnzfunjxmh.supabase.co/storage/v1/object/public/VT%20Flow/ezgif-frame-",
-      frameCount: 240,
+      frameCount: 200,
       fileType: "jpg",
     },
   },
